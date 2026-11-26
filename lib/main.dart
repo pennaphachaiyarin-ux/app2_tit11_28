@@ -64,7 +64,7 @@ class HomePage extends StatelessWidget {
                 children: [
                   const CircleAvatar(
                     radius: 40,
-                    backgroundImage: AssetImage('assets/Screenshot 2569-11-19 at 14.06.28.png'),
+                    backgroundImage: AssetImage('assets/IMG_2346 (1).JPG'),
                   ),
                   const SizedBox(width: 16),
                   Expanded(
